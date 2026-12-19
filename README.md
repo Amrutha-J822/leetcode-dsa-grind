@@ -15,3 +15,15 @@
 <p align="center">
 <a href="https://github.com/Amrutha-J822"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/github-light.svg"><img src="./assets/github-dark.svg" alt="GitHub" width="40" height="40"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/amrutha-junnuri/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="40" height="40"></a>
 </p>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0033-search-in-rotated-sorted-array) |
+## Binary Search
+|  |
+| ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0033-search-in-rotated-sorted-array) |
+<!---LeetCode Topics End-->
