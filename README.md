@@ -18,10 +18,7 @@
  
 <p align="center">
   <a href="https://github.com/Amrutha-J822">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white">
-      <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="40" height="40" />
-    </picture>
+    <img src="https://img.shields.io/badge/-%20%20-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="40" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/amrutha-junnuri/">
