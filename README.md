@@ -22,8 +22,10 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0033-search-in-rotated-sorted-array) |
+| [0704-binary-search](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0704-binary-search) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0033-search-in-rotated-sorted-array) |
+| [0704-binary-search](https://github.com/Amrutha-J822/leetcode-dsa-grind/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
